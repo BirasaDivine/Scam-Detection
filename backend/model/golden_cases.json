@@ -1,0 +1,427 @@
+{
+  "model_version": "svm_plain_masked_v2_seed42_standard_split",
+  "verdict_rule": "scam if decision_function score > cut-off",
+  "masking": "masking.mask_texts([raw])[0], scored on that masked text directly",
+  "cases": [
+    {
+      "id": 1,
+      "kind": "sms_like",
+      "raw": "Congratulations! You have won RWF 500,000 in the MTN promo. Call +250 788 123 456 now to claim your prize before midnight.",
+      "words": 22,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Congratulations! You have won amounttoken in the MTN promo. Call numtoken now to claim your prize before midnight.",
+      "expected_score": 1.956383437324066,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "kind": "sms_like",
+      "raw": "Dear customer, your account is suspended. Verify your details at www.secure-bank-check.com within 24 hours.",
+      "words": 14,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Dear customer, your account is suspended. Verify your details at linktoken within 24 hours.",
+      "expected_score": 0.7176706825984641,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "kind": "sms_like",
+      "raw": "URGENT: Your parcel is held at customs. Pay a fee of $25 at parcel-release.net/pay to release it today.",
+      "words": 18,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "URGENT: Your parcel is held at customs. Pay a fee of amounttoken at linktoken to release it today.",
+      "expected_score": 0.6151355457254448,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "kind": "sms_like",
+      "raw": "Hi Grace, I am stuck in Nairobi and lost my wallet. Please send KES 5,000 to 0722 555 019, I will pay you back Monday.",
+      "words": 25,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Hi nametoken, I am stuck in Nairobi and lost my wallet. Please send amounttoken to numtoken, I will pay you back Monday.",
+      "expected_score": 0.6649140379051571,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "kind": "sms_like",
+      "raw": "FREE entry! Text WIN to 80888 to get a chance to win a brand new iPhone. T&Cs apply.",
+      "words": 18,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "FREE entry! Text WIN to 80888 to get a chance to win a brand new iPhone. T&Cs apply.",
+      "expected_score": 1.1450227830562896,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "kind": "sms_like",
+      "raw": "Hey, are we still meeting at the cafe at 6? Let me know if you are running late.",
+      "words": 18,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Hey, are we still meeting at the cafe at 6? Let me know if you are running late.",
+      "expected_score": -0.739325970189864,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "kind": "sms_like",
+      "raw": "Mum says dinner is at 7 tonight, can you pick up bread on the way home?",
+      "words": 16,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "nametoken says dinner is at 7 tonight, can you pick up bread on the way home?",
+      "expected_score": -1.2344895293514528,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "kind": "sms_like",
+      "raw": "Thanks for the notes from class today, they really helped with the assignment.",
+      "words": 13,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Thanks for the notes from class today, they really helped with the assignment.",
+      "expected_score": -0.4943398193976851,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "kind": "sms_like",
+      "raw": "Running 10 minutes late, the bus is stuck in traffic near the market.",
+      "words": 13,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Running 10 minutes late, the bus is stuck in traffic near the market.",
+      "expected_score": -0.5423773660959104,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "kind": "sms_like",
+      "raw": "Hi Eric, the meeting moved to Thursday at 2pm in room 4. See you there.",
+      "words": 15,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "Hi nametoken, the meeting moved to Thursday at 2pm in room 4. See you there.",
+      "expected_score": -0.9294261668681851,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "kind": "chat_like",
+      "raw": "caller: Hello, this is David from the tax office. You owe a penalty of $800 and police will come unless you pay today with gift cards. receiver: What? I have never had a tax problem.",
+      "words": 35,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hello, this is nametoken from the tax office. You owe a penalty of amounttoken and police will come unless you pay today with gift cards. receiver: What? I have never had a tax problem.",
+      "expected_score": 0.437241511093558,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "kind": "chat_like",
+      "raw": "caller: Hi, I am calling from your bank security team. We saw a strange login. Please read me the code we just sent to your phone so we can block it. receiver: Okay, one second.",
+      "words": 35,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hi, I am calling from your bank security team. We saw a strange login. Please read me the code we just sent to your phone so we can block it. receiver: Okay, one second.",
+      "expected_score": 0.3542832387726732,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "kind": "chat_like",
+      "raw": "caller: Good morning, this is Microsoft support. Your computer has a virus. Install the remote app from fix-my-pc.com so I can repair it for you. receiver: How did you get my number?",
+      "words": 32,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Good morning, this is Microsoft support. Your computer has a virus. Install the remote app from linktoken so I can repair it for you. receiver: How did you get my number?",
+      "expected_score": 0.9355399569177413,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "kind": "chat_like",
+      "raw": "caller: Congratulations, you were selected for a cash reward of $1,000. To receive it we only need your social security number and date of birth. receiver: Is this real?",
+      "words": 29,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Congratulations, you were selected for a cash reward of amounttoken To receive it we only need your social security number and date of birth. receiver: Is this real?",
+      "expected_score": 1.3324955479185117,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "kind": "chat_like",
+      "raw": "caller: Hello, I am from the refund department. We overcharged you $300 and need your card number to send the money back today. receiver: Which company are you with?",
+      "words": 29,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hello, I am from the refund department. We overcharged you amounttoken and need your card number to send the money back today. receiver: Which company are you with?",
+      "expected_score": 1.069702368952615,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "scam",
+          "fpr_05": "scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "kind": "chat_like",
+      "raw": "caller: Hi, this is Sarah from Dr. Mugisha's clinic calling to confirm your appointment tomorrow at 10am. receiver: Yes, I will be there, thank you for the reminder.",
+      "words": 28,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hi, this is nametoken from Dr. nametoken's clinic calling to confirm your appointment tomorrow at 10am. receiver: Yes, I will be there, thank you for the reminder.",
+      "expected_score": -0.35460840641557473,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "scam"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "kind": "chat_like",
+      "raw": "caller: Hello, I am calling about the delivery of your sofa. The driver will arrive between 2 and 4 this afternoon. receiver: Great, I will be home all day.",
+      "words": 29,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hello, I am calling about the delivery of your sofa. The driver will arrive between 2 and 4 this afternoon. receiver: Great, I will be home all day.",
+      "expected_score": -0.5809749473914254,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "kind": "chat_like",
+      "raw": "caller: Hi, this is Peter from the library. The book you reserved is ready for pickup at the front desk. receiver: Perfect, I will come by on Saturday.",
+      "words": 28,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hi, this is nametoken from the library. The book you reserved is ready for pickup at the front desk. receiver: Perfect, I will come by on Saturday.",
+      "expected_score": -0.56259574681791,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "kind": "chat_like",
+      "raw": "caller: Good afternoon, I think I have the wrong number. I was looking for Alice's bakery. receiver: No problem, this is a private number. Have a good day.",
+      "words": 28,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Good afternoon, I think I have the wrong number. I was looking for nametoken's bakery. receiver: No problem, this is a private number. Have a good day.",
+      "expected_score": -1.2969439799196905,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "kind": "chat_like",
+      "raw": "caller: Hello, this is the school office. Classes are cancelled tomorrow because of the power cut. receiver: Thanks for letting us know, we will keep the kids at home.",
+      "words": 29,
+      "pieces_from_make_pieces": 1,
+      "expected_masked": "caller: Hello, this is the school office. Classes are cancelled tomorrow because of the power cut. receiver: Thanks for letting us know, we will keep the kids at home.",
+      "expected_score": -0.48386976127065895,
+      "expected_verdict": {
+        "sms_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "not_scam"
+        },
+        "dialogue_rule": {
+          "fpr_01": "not_scam",
+          "fpr_05": "not_scam",
+          "fpr_10": "scam"
+        }
+      }
+    }
+  ]
+}

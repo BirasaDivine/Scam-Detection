@@ -4,6 +4,7 @@ import { PageHeader, SiteFooter } from "../components/Layout";
 import app from "../App.module.css";
 import styles from "./PrivacyPage.module.css";
 
+// Placeholders: replace before .
 const LAST_UPDATED = "2026";
 const CONTACT_EMAIL = "b.divine@alustudent.com";
 
@@ -51,7 +52,9 @@ const SECTIONS: { heading: string; body: string }[] = [
   },
   {
     heading: "How to use the result.",
-    body: "ScamGuard can make mistakes. Always confirm requests for money, PINs or codes with your bank or provider.",
+    body:
+      "A verdict is a guide, not a guarantee. Before you send money or share a PIN or code, confirm the request " +
+      "through an official channel, such as calling your bank or mobile money provider on its published number.",
   },
   {
     heading: "Who it is for.",

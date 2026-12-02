@@ -8,7 +8,7 @@ Place the exported files here. They are not written by hand.
 | `cutoffs.json` | yes | decision_function cut-offs per rule |
 | `masking.py` | yes | masking v2, exported from the notebook |
 | `chunking.py` | yes | piece chunking, exported from the notebook |
-| `golden_cases.json` | no | 20 reference cases for the parity tests (tests skip without it) |
+| `golden_cases.json` | yes | 20 made-up reference cases for the parity tests (tests skip without it) |
 | `versions.txt` | yes | library versions the model was trained with |
 
 Do not edit `masking.py` or `chunking.py`. Any change moves the scores and breaks the cut-offs.
