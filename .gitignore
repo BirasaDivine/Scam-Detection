@@ -7,7 +7,6 @@ dist/
 
 # Model artefacts and any chat data stay out of git
 backend/model/*.pkl
-backend/model/golden_cases.json
 *.chat.txt
 samples/private/
 .pytest_cache/
@@ -16,3 +15,5 @@ coverage/
 backend/model/*.ipynb
 # Local SQLite counts
 backend/data/
+# Test coverage data
+.coverage
